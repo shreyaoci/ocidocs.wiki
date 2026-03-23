@@ -7,7 +7,10 @@ GO to child Compartment section;
 Steps:
 
 *Click on Create Compartment.
+
+
  Now Enter:
+
 *Name: Shreya_childcompartment
 
 
