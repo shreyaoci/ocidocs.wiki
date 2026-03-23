@@ -14,7 +14,7 @@ Open Navigation Menu:
 2)Now Enter:
 
 
-Name: Shreya_compartment
+Name: Shreya_compartment1
 
 
 Description: practice and testing 
