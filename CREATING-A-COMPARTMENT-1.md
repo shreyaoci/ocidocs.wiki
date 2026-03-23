@@ -26,10 +26,16 @@ Select Parent Compartment (Root)
 
 Click on Create Compartment
 
+<img width="949" height="492" alt="image" src="https://github.com/user-attachments/assets/6f498ad4-6513-4c33-885d-3e8cff1f355c" />
+
 Compartment is created
 
 
+
 [Note:Replace spaces with underscore]
+
+
+
 
 
 
