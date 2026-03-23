@@ -1,6 +1,6 @@
-## Creating a Child Compartment
+# Creating a Child Compartment
 
-GO to Child Compartment section;
+Go to Child Compartment section;
 
 
 
@@ -24,3 +24,11 @@ default)
 
 
 Click on create compartment.
+
+## To view the Compartment and Child compartment:
+
+Go to home page and view Recently Created ,now you can see the compartments:
+
+<img width="671" height="174" alt="image" src="https://github.com/user-attachments/assets/c978ce93-a590-4e9b-a8cf-41ef8b69d610" />
+
+
