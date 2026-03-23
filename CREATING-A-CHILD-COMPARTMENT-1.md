@@ -1,6 +1,6 @@
 ## Creating a Child Compartment
 
-GO to child Compartment section;
+GO to Child Compartment section;
 
 
 
