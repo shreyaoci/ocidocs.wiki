@@ -11,19 +11,24 @@ In Oracle Cloud Infrastructure, a Virtual Cloud Network (VCN) is created inside 
 ## Steps to create VCN in Shreya_compartment1
 
 
-###Login to OCI Console
+### Login to OCI Console
 
 
-Open Oracle Cloud Infrastructure and sign in with your credentials.
+*Open Oracle Cloud Infrastructure and sign in with your credentials.
 
 
-Navigate to Networking
+*Navigate to Networking
 
 
-Click on ☰ Menu
+*Click on ☰ Menu
 
 
 Go to: Networking → Virtual Cloud Networks
+
+<img width="951" height="408" alt="Screenshot 2026-03-24 005526" src="https://github.com/user-attachments/assets/6617dc49-de4c-4ab3-844b-0fae676d96e6" />
+
+
+
 
 
 Select Shreya_compartment1
@@ -31,7 +36,7 @@ Select Shreya_compartment1
 
 On the left side, select Shreya_compartment1(the one we created earlier)
 
-Click on create vcn;
+#### Click on create vcn;
 
 <img width="945" height="445" alt="image" src="https://github.com/user-attachments/assets/38cb927d-4c70-4062-b181-6e250d3402e2" />
 
@@ -39,13 +44,13 @@ Click on create vcn;
 
 
 
-### Enter vcn details
+##### Enter vcn details
 
 name: vcn1
 
 Compartment:Shreya_compartment1
 
-####CIDR Block: 10.0.0.0/16
+#### CIDR Block: 10.0.0.0/16
 
 
 Press the Create VCN button
