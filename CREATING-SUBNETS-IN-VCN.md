@@ -10,7 +10,7 @@ Subnets are subdivisions of a Virtual Cloud Network that help organize and secur
 
 2)PUBLIC SUBNETS
 
-###Steps to Create Subnets in VCN
+### Steps to Create Subnets in VCN
 
 
 1. Login to OCI
@@ -36,6 +36,8 @@ Click on ☰ Menu → Networking → Virtual Cloud Networks
 
 
 Select your VCN (created in Shreya_compartment1)
+
+
 3. Go to Subnets Section
 
 
@@ -88,7 +90,7 @@ CIDR Block: 10.0.0.0/24
 
 
 
-Name: Private-Subnet
+Name:private_subnet
 
 
 Compartment:Shreya_compartment1
