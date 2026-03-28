@@ -4,8 +4,8 @@
 [[ORACLE CLOUD INFRASTRUCTURE 1]]
 
 
-[[LAB 01]]
+[[LAB TEST 01]]
 
 
 
-[[LAB 02]]
+[[LAB TEST 02]]
