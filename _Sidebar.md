@@ -1,7 +1,7 @@
 [[HOME]]
 
 
-[[ORACLE CLOUD INFRASTRUCTURE ]]
+[[01 Lab - OCI Account Creation ]]
 
 
 [[LAB TEST 01]]
