@@ -59,16 +59,16 @@
 <img width="942" height="427" alt="image" src="https://github.com/user-attachments/assets/4ceccf9e-aec6-48aa-a9fd-19b79dc605ed" />
 
 
-####### Open Your VCN
+# Open Your VCN
 
 
-######## Create Public Subnet
+## Create Public Subnet
 
 
  Create Subnet
 
 
-Click Create Subnet
+### Click Create Subnet
 
 
  Enter Details
@@ -97,10 +97,10 @@ Click Create Subnet
 
 
 
-######### Create Private Subnet
+ Create Private Subnet
 
 
- Create Another Subnet
+#### Create Another Subnet
 
 
 Click Create Subnet again
@@ -132,10 +132,10 @@ IPv4 CIDR Block: 10.0.1.0/24
  Create
 
 
-########## Click Create Subnet
+ Click Create Subnet
 
 
-########### Final Architecture
+Final Architecture
 
 
 
