@@ -33,10 +33,10 @@ Click on “Create Compartment”
 
 
 
-Name: Enter a unique name (e.g., test_compartment)
+Name: Enter a unique name
 
 
-Description: Optional (e.g.,for practice and learning)
+Description: Optional 
 
 
 Parent Compartment: Select the compartment under which you want to create it (usually root compartment)
@@ -74,10 +74,10 @@ Enter Details
 
 Fill in the following:
 
-Name: Enter the child compartment name (e.g., networking_compartment)
+Name: Enter a name for networking
 
 
-Description: Optional (e.g., for networking)
+Description: Optional 
 
 
 Parent Compartment:
@@ -104,10 +104,10 @@ Click Create Compartment
 Fill details:
 
 
-Name: compute_compartment
+Name: Enter a name for compute compartment
 
 
-Description: to compute 
+Description: optional
 
 
 Parent Compartment: Select the same parent compartment
