@@ -1,127 +1,132 @@
 # Compartment Creation in Oracle Cloud Infrastructure (OCI)
 
 
-## Steps to Create a Compartment
+## Step 1: Login to OCI Console
 
 
-### Login to OCI Console
+- Go to Oracle Cloud Console  
 
 
-Go to Oracle Cloud Console and sign in with your credentials.
+- Sign in with your credentials  
 
 
-Open Identity & Security
+## Step 2: Open Compartments
 
 
-From the top-left menu (☰), click:
+- Click Navigation Menu (☰) 
 
+ 
+- Go to: Identity & Security → Compartments  
 
-Identity & Security → Compartments
 
 
-<img width="952" height="419" alt="image" src="https://github.com/user-attachments/assets/7c163eea-ed6f-4532-a542-d5ba616036b3" />
+![Open Compartments](https://github.com/user-attachments/assets/7c163eea-ed6f-4532-a542-d5ba616036b3)
 
 
 
+## Step 3: Create Compartment
 
-Click on “Create Compartment”
 
+- Click **Create Compartment**  
 
-#### Enter Compartment Details
 
-<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/09c2c330-41d6-4bf4-aa4f-56ac575769d6" />
+## Step 4: Enter Compartment Details
 
 
+![Compartment Details](https://github.com/user-attachments/assets/09c2c330-41d6-4bf4-aa4f-56ac575769d6)
 
-Name: 'Enter a unique name'
 
 
-Description: 'Optional'
+- **Name**: Enter a unique name  
 
 
-Parent Compartment:' Select the compartment under which you want to create it (usually root compartment)'
+- **Description**: Optional  
 
 
-Click “Create Compartment”
+- **Parent Compartment**: Select the parent compartment (usually root)  
 
 
- Compartment Created Successfully
 
-# Child Compartment Creation in Oracle Cloud (OCI)
+## Step 5: Create
 
 
- Open Compartments
+- Click **Create Compartment**  
 
 
-Click on the Navigation Menu (☰)
+## Result
 
 
-Go to:
+- Compartment created successfully  
 
-Identity & Security → Compartments
+---
 
+# Child Compartment Creation in Oracle Cloud Infrastructure (OCI)
 
- Now scroll down to Child Compartment
 
+## Step 1: Open Compartments
 
-<img width="938" height="448" alt="image" src="https://github.com/user-attachments/assets/8280ea65-91dc-407e-a332-cf7459e002ee" />
 
+- Click Navigation Menu (☰) 
 
-Click the “Create Compartment” button
+ 
+- Go to: Identity & Security → Compartments  
 
 
-Enter Details
+![Child Compartment List](https://github.com/user-attachments/assets/8280ea65-91dc-407e-a332-cf7459e002ee)
 
-Fill in the following:
 
-Name: 'Enter a name for networking'
 
+## Step 2: Create Child Compartment (Networking)
 
-Description: Optional 
 
+- Click **Create Compartment**  
 
-Parent Compartment:
 
-Select the existing compartment (this makes it a child compartment)
+![Networking Compartment](https://github.com/user-attachments/assets/25bdbca1-bf85-43ee-bf69-8f6199c73a05)
 
 
-<img width="952" height="430" alt="image" src="https://github.com/user-attachments/assets/25bdbca1-bf85-43ee-bf69-8f6199c73a05" />
+- **Name**: Enter a name for networking compartment  
 
 
-Step 5: Create
+- **Description**: Optional  
 
 
-Click Create Compartment
+- **Parent Compartment**: Select existing compartment  
 
-###### Again click Create Compartment
 
 
-<img width="950" height="427" alt="image" src="https://github.com/user-attachments/assets/ea26d699-5605-4bd3-919e-440304564ab4" />
+- Click **Create Compartment**  
 
 
+## Step 3: Create Child Compartment (Compute)
 
 
-Fill details:
+- Click **Create Compartment** again  
 
 
-Name: 'Enter a name for compute compartment'
+![Compute Compartment](https://github.com/user-attachments/assets/ea26d699-5605-4bd3-919e-440304564ab4)
 
 
-Description: 'optional'
 
+- **Name**: Enter a name for compute compartment  
 
-Parent Compartment: 'Select the same parent compartment'
 
+- **Description**: Optional  
 
-Click Create.
 
-###### Two child compartments are created under the parent:
+- **Parent Compartment**: Select the same parent compartment  
 
-<img width="944" height="428" alt="image" src="https://github.com/user-attachments/assets/9a46620b-a016-4aae-b331-2cb5d96f6131" />
 
 
+- Click **Create Compartment**  
 
-* Networking-Compartment → used for networking resources (VCN, Subnets)
 
 
-* Compute-Compartment → used for compute resources (VM instances)
+## Final Result
+
+
+![Final Compartments](https://github.com/user-attachments/assets/9a46620b-a016-4aae-b331-2cb5d96f6131)
+
+- Two child compartments are created under the parent:
+  - Networking compartment → used for networking resources (VCN, subnets)  
+  - Compute compartment → used for compute resources (instances)  
