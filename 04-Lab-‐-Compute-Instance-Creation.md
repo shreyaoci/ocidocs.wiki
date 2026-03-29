@@ -36,11 +36,6 @@ Click Create Instance
 
 Step 4: Enter Basic Details
 
-
-<img width="935" height="433" alt="image" src="https://github.com/user-attachments/assets/54df9e85-f068-4cf9-aa11-3205cfcf4dfe" />
-
-
-
 Name: test_compute
 
 Compartment: compute_compartment 
