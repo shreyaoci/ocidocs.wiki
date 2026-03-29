@@ -38,13 +38,13 @@
 
 
 
-* Name:vcn
+* Name: Enter a name for the VCN
 
 
 * Compartment: Select networking_compartment 
 
 
-* IPv4 CIDR Block: 10.0.0.0/16
+* IPv4 CIDR Block: Enter a valid CIDR range (e.g., 10.0.0.0/16)
 
 
  Create
@@ -53,7 +53,7 @@
 * Click Create VCN
 
 
-###### Create Subnet
+# Create Subnet
 
 
 <img width="942" height="427" alt="image" src="https://github.com/user-attachments/assets/4ceccf9e-aec6-48aa-a9fd-19b79dc605ed" />
@@ -76,8 +76,7 @@
 <img width="959" height="394" alt="image" src="https://github.com/user-attachments/assets/d605e1ec-e578-4999-888f-1aa8d6952f85" />
 
 
-Name: pub_subnet
-
+Subnet Name: Enter a name for the public subnet
 
 Compartment: networking_compartment 
 
@@ -85,7 +84,7 @@ Compartment: networking_compartment
 Subnet Type: Public Subnet 
 
 
-IPv4 CIDR Block: 10.0.0.0/24
+IPv4 CIDR Block: Enter a valid subnet range (e.g., 10.0.0.0/24)
 
 
  Configure Public Access 
@@ -112,8 +111,7 @@ Click Create Subnet again
 
 
 
-Name: priv_subnet
-
+Subnet Name: Enter a name for the private subnet
 
 Compartment: networking_compartment
 
@@ -121,8 +119,7 @@ Compartment: networking_compartment
 Subnet Type: Private Subnet 
 
 
-IPv4 CIDR Block: 10.0.1.0/24
-
+IPv4 CIDR Block: Enter a valid subnet range (e.g., 10.0.1.0/24)
 
  Configure Private Access
 
