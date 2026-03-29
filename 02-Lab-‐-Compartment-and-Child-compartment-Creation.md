@@ -47,7 +47,7 @@ Click “Create Compartment”
 
  Compartment Created Successfully
 
-##### Child Compartment Creation in Oracle Cloud (OCI)
+# Child Compartment Creation in Oracle Cloud (OCI)
 
 
  Open Compartments
