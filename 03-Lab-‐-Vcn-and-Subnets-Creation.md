@@ -88,9 +88,7 @@ Subnet Type: Public Subnet
 IPv4 CIDR Block: 10.0.0.0/24
 
 
- Configure Public Access
-
-Create: 
+ Configure Public Access 
 
 
 Click Create Subnet
@@ -100,7 +98,7 @@ Click Create Subnet
 # Create Private Subnet
 
 
-## Create Another Subnet
+Create another Subnet
 
 
 Click Create Subnet again
@@ -135,7 +133,7 @@ IPv4 CIDR Block: 10.0.1.0/24
  Click Create Subnet
 
 
-Final Architecture
+# Final Architecture
 
 
 
