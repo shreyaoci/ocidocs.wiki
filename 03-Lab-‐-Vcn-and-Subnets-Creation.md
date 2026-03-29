@@ -1,153 +1,168 @@
-# VCN & Subnet Creation in Oracle Cloud Infrastructure
+# VCN & Subnet Creation in Oracle Cloud Infrastructure (OCI)
 
-## Login to OCI
 
-* Open the Oracle Cloud Console  
+## Step 1: Login to OCI
 
 
-* Sign in with your credentials
+- Open the Oracle Cloud Console  
 
 
+- Sign in with your credentials  
 
-### Go to Networking
 
-* Click on Navigation Menu (☰)
-* Go to: Networking → Virtual Cloud Networks (VCN)
 
-<img width="959" height="439" alt="image" src="https://github.com/user-attachments/assets/9fde9b69-cdaa-4548-aa03-240e31c32736" />
+## Step 2: Navigate to Networking
 
 
+- Click Navigation Menu (☰) 
 
+ 
+- Go to: Networking → Virtual Cloud Networks (VCN)  
 
 
-#### Create VCN
+![VCN Page](https://github.com/user-attachments/assets/9fde9b69-cdaa-4548-aa03-240e31c32736)
 
+---
 
+## Step 3: Create VCN
 
-* Click Create VCN
 
-<img width="956" height="422" alt="image" src="https://github.com/user-attachments/assets/ed4304f4-2759-4315-894b-f1d58efbb2fd" />
+- Click **Create VCN**  
 
 
+![Create VCN](https://github.com/user-attachments/assets/ed4304f4-2759-4315-894b-f1d58efbb2fd)
 
+---
 
-##### Enter VCN Details
+## Step 4: Enter VCN Details
 
-<img width="952" height="403" alt="image" src="https://github.com/user-attachments/assets/220e395c-d91f-4dab-97cd-6850becf37c3" />
 
+![VCN Details](https://github.com/user-attachments/assets/220e395c-d91f-4dab-97cd-6850becf37c3)
 
 
+- **Name**: Enter a name for the VCN  
 
-* Name: Enter a name for the VCN
 
+- **Compartment**: Select networking compartment 
 
-* Compartment: Select networking_compartment 
+ 
+- **IPv4 CIDR Block**: Enter a valid CIDR range (e.g., 10.0.0.0/16)  
 
 
-* IPv4 CIDR Block: Enter a valid CIDR range (e.g., 10.0.0.0/16)
+## Step 5: Create
 
 
- Create
+- Click **Create VCN**  
 
+---
 
-* Click Create VCN
+# Subnet Creation
 
+## Step 6: Open Your VCN
 
-# Create Subnet
 
+- Select the created VCN  
 
-<img width="942" height="427" alt="image" src="https://github.com/user-attachments/assets/4ceccf9e-aec6-48aa-a9fd-19b79dc605ed" />
 
+![Open VCN](https://github.com/user-attachments/assets/4ceccf9e-aec6-48aa-a9fd-19b79dc605ed)
 
- Open Your VCN
+---
 
+## Step 7: Create Public Subnet
 
-# Create Public Subnet
 
+- Click **Create Subnet**  
 
- Create Subnet
 
 
-## Click Create Subnet
+### Enter Details
 
 
- Enter Details
+![Public Subnet](https://github.com/user-attachments/assets/d605e1ec-e578-4999-888f-1aa8d6952f85)
 
-<img width="959" height="394" alt="image" src="https://github.com/user-attachments/assets/d605e1ec-e578-4999-888f-1aa8d6952f85" />
 
 
-Subnet Name: Enter a name for the public subnet
+- **Subnet Name**: Enter a name for the public subnet  
 
-Compartment: networking_compartment 
 
+- **Compartment**: Select networking compartment  
 
-Subnet Type: Public Subnet 
 
+- **Subnet Type**: Public  
 
-IPv4 CIDR Block: Enter a valid subnet range (e.g., 10.0.0.0/24)
 
+- **IPv4 CIDR Block**: Enter a valid subnet range (e.g., 10.0.0.0/24)  
 
- Configure Public Access 
 
 
-Click Create Subnet
+### Configure Public Access
 
 
+- Route Table: Use Internet Gateway  
 
-# Create Private Subnet
 
+- Public IP Assignment: Enabled  
 
-Create another Subnet
 
 
-Click Create Subnet again
+- Click **Create Subnet**  
 
 
- Enter Details
+---
 
-<img width="926" height="413" alt="image" src="https://github.com/user-attachments/assets/7506596e-7414-4f44-8830-d2ef32f4745a" />
+## Step 8: Create Private Subnet
 
 
+- Click **Create Subnet** again  
 
 
 
-Subnet Name: Enter a name for the private subnet
+### Enter Details
 
-Compartment: networking_compartment
 
 
-Subnet Type: Private Subnet 
+![Private Subnet](https://github.com/user-attachments/assets/7506596e-7414-4f44-8830-d2ef32f4745a)
 
 
-IPv4 CIDR Block: Enter a valid subnet range (e.g., 10.0.1.0/24)
 
- Configure Private Access
+- **Subnet Name**: Enter a name for the private subnet  
 
 
- Create
+- **Compartment**: Select networking compartment  
 
 
- Click Create Subnet
+- **Subnet Type**: Private  
 
 
-# Final Architecture
+- **IPv4 CIDR Block**: Enter a valid subnet range (e.g., 10.0.1.0/24)  
 
 
+### Configure Private Access
 
-VCN: vcn
 
+- Route Table: Do not use Internet Gateway  
 
-Subnets:
 
-<img width="939" height="449" alt="image" src="https://github.com/user-attachments/assets/2c56c1b3-2b61-42eb-99c1-ef0e62bc214d" />
+- Public IP Assignment: Disabled  
 
 
 
+- Click **Create Subnet**  
 
+---
 
-public_subnet  → Internet access
+## Final Architecture
 
 
-private-Subnet  → Secures internal use
 
+![Final Architecture](https://github.com/user-attachments/assets/2c56c1b3-2b61-42eb-99c1-ef0e62bc214d)
 
+
+
+- VCN → Contains multiple subnets  
+
+
+- Public Subnet → Used for internet-facing resources  
+
+
+- Private Subnet → Used for secure internal resources  
