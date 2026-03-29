@@ -36,18 +36,22 @@ Click Create Instance
 
 Step 4: Enter Basic Details
 
-Name: test_compute
 
-Compartment: compute_compartment 
-
-
-Step 5: Image & Shape Selection
+Name: Enter a name for the compute instance
 
 
-Image (OS): Oracle Linux 8 
+Compartment: Select the compute compartment
 
 
-Shape: AMD-based (e.g., VM.Standard.E2.1.Micro)
+
+Step 5: Choose Image & Shape
+
+
+Image (Operating System): Select an OS (e.g., Oracle Linux 8)
+
+
+Shape: Select a suitable shape (e.g., AMD-based instance)
+
 
 
 Step 6: Configure Networking
@@ -57,22 +61,36 @@ Step 6: Configure Networking
 
 
 
-VCN:vcn
+VCN: Select your created VCN
 
 
-Subnet:pub_subnet
+Subnet: Select public or private subnet
 
 
-Step 7: Add SSH Key (PuTTY Method)
+Public IP Assignment:
 
 
-### Open PuTTYgen
+Enable (for public subnet)
+
+
+Disable (for private subnet)
+
+
+
+Step 7: Add SSH Key
+
+
+SSH Key: Generate using a key generation tool (e.g., PuTTYgen)
+
+
+Paste the public key
+
+
+Save the private key securely
 
 
 Click Generate
 
-
-Copy the Public Key
 
 
 <img width="939" height="448" alt="image" src="https://github.com/user-attachments/assets/c3a33008-4929-4708-affb-5865be6c3847" />
@@ -80,10 +98,6 @@ Copy the Public Key
 
 #### In OCI:
 
-Select: Paste Public Keys
-
-
-Paste the copied key
 
 <img width="949" height="394" alt="image" src="https://github.com/user-attachments/assets/50cdf44d-be89-4c14-a17f-4f6e526a5b17" />
 
