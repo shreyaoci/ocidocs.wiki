@@ -1,6 +1,6 @@
 # VCN & Subnet Creation in Oracle Cloud Infrastructure
 
-## Step 1: Login to OCI
+## Login to OCI
 
 * Open the Oracle Cloud Console  
 
@@ -9,7 +9,7 @@
 
 
 
-### Step 2: Go to Networking
+### Go to Networking
 
 * Click on Navigation Menu (☰)
 * Go to: Networking → Virtual Cloud Networks (VCN)
@@ -22,7 +22,7 @@
 
 #### Create VCN
 
-##### Create VCN
+
 
 * Click Create VCN
 
@@ -31,7 +31,7 @@
 
 
 
-###### Enter VCN Details
+##### Enter VCN Details
 
 <img width="952" height="403" alt="image" src="https://github.com/user-attachments/assets/220e395c-d91f-4dab-97cd-6850becf37c3" />
 
@@ -47,22 +47,22 @@
 * IPv4 CIDR Block: 10.0.0.0/16
 
 
-####### Create
+ Create
 
 
 * Click Create VCN
 
 
-######## Create Subnet
+###### Create Subnet
 
 
 <img width="942" height="427" alt="image" src="https://github.com/user-attachments/assets/4ceccf9e-aec6-48aa-a9fd-19b79dc605ed" />
 
 
+####### Open Your VCN
 
-######### Open Your VCN
 
-########## Create Public Subnet
+######## Create Public Subnet
 
 
  Create Subnet
@@ -97,10 +97,10 @@ Click Create Subnet
 
 
 
-########### Create Private Subnet
+######### Create Private Subnet
 
 
-############ Create Another Subnet
+ Create Another Subnet
 
 
 Click Create Subnet again
@@ -132,10 +132,10 @@ IPv4 CIDR Block: 10.0.1.0/24
  Create
 
 
-############# Click Create Subnet
+########## Click Create Subnet
 
 
-############## Final Architecture
+########### Final Architecture
 
 
 
