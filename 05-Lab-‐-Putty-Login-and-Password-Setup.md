@@ -2,31 +2,25 @@
 
 ## Step 1: Open PuTTY
 
-
-- Launch PuTTY 
- 
+- Launch PuTTY  
 
 ## Step 2: Enter Host Details
 
 - Host Name:
-  
-  Copy(public-ip-address)
-  
+
+  Copy (public-ip-address) 
+ 
 - Port: 22  
 
 ## Step 3: Attach Private Key
 
-
-- Go to: Connection → SSH → Auth
-
-  
-- Select your `.ppk` file  
+- Go to: Connection → SSH → Auth 
+ 
+- Select your file  
 
 ## Step 4: Connect
 
-
 - Click **Open**
-
   
 - Click **Yes** on security alert
   
@@ -41,8 +35,6 @@
 ---
 
 ## Step 6: Switch to Root User
-
-
 ```bash
 sudo su -
 ````
@@ -57,9 +49,7 @@ passwd root
 
 * Type and retype password
 
-
 * `opc` is the default user in Oracle Linux
-
 
 * Password will not be visible while typing
 
@@ -67,9 +57,7 @@ passwd root
 
 ---
 
-# Backup
-
-## Backup of sshd_config File
+## Step 8: Backup SSH Configuration
 
 ```bash
 cp -p /etc/ssh/sshd_config /etc/ssh/sshd_config_bkp
@@ -79,7 +67,7 @@ cp -p /etc/ssh/sshd_config /etc/ssh/sshd_config_bkp
 
 ---
 
-## Edit SSH Configuration
+## Step 9: Edit SSH Configuration
 
 ```bash
 cd /etc/ssh
@@ -90,36 +78,28 @@ vi sshd_config
 
 ---
 
-## Password Authentication
-
-
-<img width="509" height="286" alt="image" src="https://github.com/user-attachments/assets/70921694-6ab5-4c38-9d6c-6f6c499eb254" />
-
----
-
-# Inside vi Editor
+## Step 10: Modify in vi Editor
 
 * Add:
 
   ```
-  allowusers root
+  AllowUsers root
   ```
-
 * Press `Esc`
-
-* Type:
-
-  ```
-  :wq
-  ```
-
+* Type `:wq`
 * Press Enter
 
 <img width="494" height="291" alt="image" src="https://github.com/user-attachments/assets/d8c13397-b29d-4adc-857a-3fa46f2d19b3" />
 
 ---
 
-## SSH Service Commands (systemctl)
+## Step 11: Password Authentication
+
+<img width="509" height="286" alt="image" src="https://github.com/user-attachments/assets/70921694-6ab5-4c38-9d6c-6f6c499eb254" />
+
+---
+
+## Step 12: SSH Service Commands
 
 ```bash
 systemctl start sshd
@@ -129,6 +109,3 @@ systemctl status sshd
 
 <img width="494" height="289" alt="image" src="https://github.com/user-attachments/assets/87a68e9f-f31d-40b8-a8bb-db668d26dc90" />
 ```
-
----
-
