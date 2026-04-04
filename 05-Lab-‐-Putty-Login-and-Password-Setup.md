@@ -6,7 +6,7 @@
 
 ## Step 2: Enter Host Details
 - Host Name:
-  opc@<public-ip-address>  
+  <public-ip-address>  
 - Port: 22  
 
 
