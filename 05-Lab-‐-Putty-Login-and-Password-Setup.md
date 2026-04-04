@@ -6,36 +6,41 @@
 
 ## Step 2: Enter Host Details
 
-- Host Name:
-
-  Copy (public-ip-address) 
- 
+- Host Name: Copy (public-ip-address)
+  
 - Port: 22  
 
 ## Step 3: Attach Private Key
 
-- Go to: Connection → SSH → Auth 
- 
+- Go to: Connection → SSH → Auth
+  
 - Select your file  
 
 ## Step 4: Connect
 
 - Click **Open**
+
   
-- Click **Yes** on security alert
-  
+- Click **Yes** on security alert 
+
+ 
 
 ## Step 5: Login
 
-- Logged in as:  
-  opc  
 
-<img width="497" height="291" alt="image" src="https://github.com/user-attachments/assets/212fd59c-e140-4525-bcb7-ce83018887d4" />
+- Logged in as: opc  
+
+
+
+<img width="487" height="281" alt="image" src="https://github.com/user-attachments/assets/0c445ce0-d0a0-4716-bfb3-e563aa340837" />
 
 ---
 
 ## Step 6: Switch to Root User
+
+
 ```bash
+
 sudo su -
 ````
 
@@ -49,12 +54,15 @@ passwd root
 
 * Type and retype password
 
+
 * `opc` is the default user in Oracle Linux
+
 
 * Password will not be visible while typing
 
-<img width="487" height="281" alt="image" src="https://github.com/user-attachments/assets/0c445ce0-d0a0-4716-bfb3-e563aa340837" />
 
+
+<img width="497" height="291" alt="image" src="https://github.com/user-attachments/assets/212fd59c-e140-4525-bcb7-ce83018887d4" />
 
 ---
 
@@ -84,10 +92,12 @@ vi sshd_config
 * Add:
 
   ```
-  AllowUsers root
+  allowusers root
   ```
 * Press `Esc`
+
 * Type `:wq`
+
 * Press Enter
 
 <img width="494" height="291" alt="image" src="https://github.com/user-attachments/assets/d8c13397-b29d-4adc-857a-3fa46f2d19b3" />
@@ -110,3 +120,5 @@ systemctl status sshd
 
 <img width="494" height="289" alt="image" src="https://github.com/user-attachments/assets/87a68e9f-f31d-40b8-a8bb-db668d26dc90" />
 ```
+
+---
