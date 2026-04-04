@@ -30,7 +30,7 @@
 - Logged in as:  
   opc  
 
-<img width="487" height="281" alt="image" src="https://github.com/user-attachments/assets/0c445ce0-d0a0-4716-bfb3-e563aa340837" />
+<img width="497" height="291" alt="image" src="https://github.com/user-attachments/assets/212fd59c-e140-4525-bcb7-ce83018887d4" />
 
 ---
 
@@ -53,7 +53,8 @@ passwd root
 
 * Password will not be visible while typing
 
-<img width="497" height="291" alt="image" src="https://github.com/user-attachments/assets/212fd59c-e140-4525-bcb7-ce83018887d4" />
+<img width="487" height="281" alt="image" src="https://github.com/user-attachments/assets/0c445ce0-d0a0-4716-bfb3-e563aa340837" />
+
 
 ---
 
