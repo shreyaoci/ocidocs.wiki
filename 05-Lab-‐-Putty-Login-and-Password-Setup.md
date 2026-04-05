@@ -41,7 +41,7 @@
 
 ```bash
 
-sudo su -
+sudo su - root
 ````
 
 ---
