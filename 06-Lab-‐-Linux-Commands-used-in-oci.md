@@ -1,78 +1,125 @@
-# Linux Commands Practice
- Step 1: Login to Compute Instance
+# Linux Commands Practice (OCI)
 
-## login as: root
+---
 
-/images/login.png
+## Step 1: Login to Compute Instance
 
+```bash
+
+login as: root
+```
 
 Logs into the OCI compute instance as root user.
 
-# Step 2: Check Current Directory & Files
+
+<img width="497" height="286" alt="image" src="https://github.com/user-attachments/assets/ac2f109c-d72b-4db8-8953-55cd989c6dc1" />
+
+---
+
+## Step 2: Check Current Directory & Files
+
+```bash
 
 ls
+```
 
-/images/home.png
+Lists files and folders in current directory.
 
-## Lists files and folders in current directory.
 
+```bash
 pwd
+```
 
-## Shows current working directory path.
+Shows current working directory path.
 
- Step 3: Create Directory
+---
+
+## Step 3: Create Directory
+
+```bash
 mkdir shreya1
+```
 
-# Creates a new folder named shreya1.
+Creates a new folder named `shreya1`.
 
+```bash
 ls
+```
 
-## Verifies the directory is created.
+Verifies the directory is created.
 
-/images/file-ops.png
+---
 
+## Step 4: Navigate Between Directories
 
- Step 4: Navigate Between Directories
+```bash
 cd ..
+```
 
- Moves one level up in directory structure.
+Moves one level up in directory structure.
+
+```bash
 
 cd /var/lib
+```
 
- Moves to /var/lib directory.
+Moves to `/var/lib` directory.
+
+
+<img width="494" height="288" alt="image" src="https://github.com/user-attachments/assets/a24856ec-4939-4c36-8997-dc0a493efa47" />
+
+---
 
 ## Step 5: File Operations
 
-cat shreya.txt
+```bash
 
- Displays file content (error if file doesn’t exist).
+cat shreya.txt
+```
+
+Displays file content (error if file doesn’t exist).
+
+```bash
 
 touch shreya.txt
+```
 
- Creates a new empty file.
+Creates a new empty file.
+
+---
 
 ## Step 6: Edit File using VI Editor
 
-/images/vi.png
-
+```bash
 
 vi shreya.txt
+```
 
- Opens file in VI editor for editing.
+Opens file in VI editor for editing.
+
+
+<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/3b1c8f3a-vi-editor-example" />
+
 
 VI Basic Controls:
-Press i → Insert mode
-Press Esc → Exit insert mode
-Type :wq → Save and exit
+
+* Press `i` → Insert mode
+* Press `Esc` → Exit insert mode
+* Type `:wq` → Save and exit
+
+---
 
 ## Step 7: Help Command (Manual Page)
 
+```bash
+
 man ls
+```
 
-/images/man.png
-
- Opens manual/help page for ls command.
-
+Opens manual/help page for `ls` command.
 
 
+<img width="502" height="281" alt="image" src="https://github.com/user-attachments/assets/51e5ce53-80f0-4a87-bdf0-061dd067ee6c" />
+
+---
 
