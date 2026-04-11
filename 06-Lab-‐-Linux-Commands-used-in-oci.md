@@ -1,3 +1,9 @@
+He’s right 👍 — in documentation you should **never use personal names**, always keep it **generic**.
+
+Here’s your **corrected version (no “shreya” anywhere, fully professional)** 👇
+
+---
+
 # Linux Commands Practice (OCI)
 
 ---
@@ -5,12 +11,10 @@
 ## Step 1: Login to Compute Instance
 
 ```bash
-
 login as: root
 ```
 
 Logs into the OCI compute instance as root user.
-
 
 <img width="497" height="286" alt="image" src="https://github.com/user-attachments/assets/ac2f109c-d72b-4db8-8953-55cd989c6dc1" />
 
@@ -19,12 +23,10 @@ Logs into the OCI compute instance as root user.
 ## Step 2: Check Current Directory & Files
 
 ```bash
-
 ls
 ```
 
 Lists files and folders in current directory.
-
 
 ```bash
 pwd
@@ -37,10 +39,10 @@ Shows current working directory path.
 ## Step 3: Create Directory
 
 ```bash
-mkdir shreya1
+mkdir <directory_name>
 ```
 
-Creates a new folder named `shreya1`.
+Creates a new folder.
 
 ```bash
 ls
@@ -59,12 +61,10 @@ cd ..
 Moves one level up in directory structure.
 
 ```bash
-
-cd /var/lib
+cd <path>
 ```
 
-Moves to `/var/lib` directory.
-
+Moves to a specific directory.
 
 <img width="494" height="288" alt="image" src="https://github.com/user-attachments/assets/a24856ec-4939-4c36-8997-dc0a493efa47" />
 
@@ -73,15 +73,13 @@ Moves to `/var/lib` directory.
 ## Step 5: File Operations
 
 ```bash
-
-cat shreya.txt
+cat <file_name>
 ```
 
 Displays file content (error if file doesn’t exist).
 
 ```bash
-
-touch shreya.txt
+touch <file_name>
 ```
 
 Creates a new empty file.
@@ -91,15 +89,12 @@ Creates a new empty file.
 ## Step 6: Edit File using VI Editor
 
 ```bash
-
-vi shreya.txt
+vi <file_name>
 ```
 
 Opens file in VI editor for editing.
 
-
 <img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/3b1c8f3a-vi-editor-example" />
-
 
 VI Basic Controls:
 
@@ -112,12 +107,10 @@ VI Basic Controls:
 ## Step 7: Help Command (Manual Page)
 
 ```bash
-
 man ls
 ```
 
 Opens manual/help page for `ls` command.
-
 
 <img width="502" height="281" alt="image" src="https://github.com/user-attachments/assets/51e5ce53-80f0-4a87-bdf0-061dd067ee6c" />
 
