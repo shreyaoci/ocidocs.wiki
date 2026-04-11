@@ -1,14 +1,14 @@
 # Linux Commands Practice (OCI)
 
 ---
+
 ## Step 1: Login to Compute Instance
 
-
+```bash
 login as: root
 ````
 
 Logs into the OCI compute instance as root user.
-
 
 <img width="497" height="286" src="https://github.com/user-attachments/assets/ac2f109c-d72b-4db8-8953-55cd989c6dc1" />
 
@@ -16,13 +16,13 @@ Logs into the OCI compute instance as root user.
 
 ## Step 2: Check Current Directory & Files
 
-
-```
+```bash
 ls
 ```
 
 Lists files and folders in current directory.
 
+```bash
 pwd
 ```
 
@@ -32,12 +32,13 @@ Shows current working directory path.
 
 ## Step 3: Create Directory
 
-
+```bash
 mkdir <directory_name>
 ```
 
 Creates a new folder.
 
+```bash
 ls
 ```
 
@@ -47,11 +48,13 @@ Verifies the directory is created.
 
 ## Step 4: Navigate Between Directories
 
+```bash
 cd ..
 ```
 
 Moves one level up in directory structure.
 
+```bash
 cd <path>
 ```
 
@@ -116,4 +119,3 @@ Opens manual/help page for `ls` command.
 ```
 
 ---
-
