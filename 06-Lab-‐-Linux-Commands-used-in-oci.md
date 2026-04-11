@@ -88,7 +88,7 @@ vi <file_name>
 
 Opens file in VI editor for editing.
 
-<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/3b1c8f3a-vi-editor-example" />
+<img width="500" height="280" alt="vi-editor" src="https://github.com/user-attachments/assets/6f2c3b8e-1a2b-4cde-9f12-123456789abc" />
 
 VI Basic Controls:
 
