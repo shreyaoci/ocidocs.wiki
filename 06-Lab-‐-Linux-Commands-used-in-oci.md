@@ -1,9 +1,3 @@
-He’s right 👍 — in documentation you should **never use personal names**, always keep it **generic**.
-
-Here’s your **corrected version (no “shreya” anywhere, fully professional)** 👇
-
----
-
 # Linux Commands Practice (OCI)
 
 ---
