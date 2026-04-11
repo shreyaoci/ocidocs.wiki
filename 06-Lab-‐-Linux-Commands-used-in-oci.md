@@ -1,9 +1,10 @@
 # Linux Commands Practice (OCI)
 
-
+---
 
 ## Step 1: Login to Compute Instance
 
+```bash
 login as: root
 ````
 
@@ -15,11 +16,13 @@ Logs into the OCI compute instance as root user.
 
 ## Step 2: Check Current Directory & Files
 
+```bash
 ls
 ```
 
 Lists files and folders in current directory.
 
+```bash
 pwd
 ```
 
@@ -29,25 +32,29 @@ Shows current working directory path.
 
 ## Step 3: Create Directory
 
+```bash
 mkdir <directory_name>
 ```
 
 Creates a new folder.
 
+```bash
 ls
 ```
 
 Verifies the directory is created.
 
-
+---
 
 ## Step 4: Navigate Between Directories
 
+```bash
 cd ..
 ```
 
 Moves one level up in directory structure.
 
+```bash
 cd <path>
 ```
 
@@ -59,12 +66,13 @@ Moves to a specific directory.
 
 ## Step 5: File Operations
 
+```bash
 cat <file_name>
 ```
 
 Displays file content (error if file doesn’t exist).
 
-
+```bash
 touch <file_name>
 ```
 
@@ -74,7 +82,7 @@ Creates a new empty file.
 
 ## Step 6: Edit File using VI Editor
 
-
+```bash
 vi <file_name>
 ```
 
@@ -92,7 +100,7 @@ VI Basic Controls:
 
 ## Step 7: Help Command (Manual Page)
 
-
+```bash
 man ls
 ```
 
@@ -107,5 +115,4 @@ Opens manual/help page for `ls` command.
 * Practiced basic Linux commands on OCI instance
 * Learned directory navigation, file creation, and editing
 * Used manual pages for command help
-
 
