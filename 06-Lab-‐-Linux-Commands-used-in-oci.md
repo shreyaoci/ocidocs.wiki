@@ -6,7 +6,8 @@
 
 login as: root
 
-<img width="491" height="289" src="https://github.com/user-attachments/assets/43dbe162-7131-46d9-8bdc-19762fc2ba80" />
+<img width="491" height="283" alt="image" src="https://github.com/user-attachments/assets/bcdc5f84-9091-41ca-951b-2ee4f43f6060" />
+ 
 
 Enter password when prompted.
 
