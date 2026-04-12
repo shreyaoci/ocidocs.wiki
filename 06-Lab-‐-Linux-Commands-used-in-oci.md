@@ -1,118 +1,143 @@
-# Linux Commands Practice (OCI)
+# Linux Commands Practice
 
 ---
 
-## Step 1: Login to Compute Instance
+## Step 1: Login to Instance
 
-```bash
 login as: root
-````
 
-Logs into the OCI compute instance as root user.
 
-<img width="497" height="286" src="https://github.com/user-attachments/assets/ac2f109c-d72b-4db8-8953-55cd989c6dc1" />
+<img width="491" height="289" src="https://github.com/user-attachments/assets/43dbe162-7131-46d9-8bdc-19762fc2ba80" />
+
+
+Enter password when prompted.
+
+
+Logs into the system as root user.
+
 
 ---
 
-## Step 2: Check Current Directory & Files
+## Step 2: Check Current Directory
 
-```bash
-ls
-```
 
-Lists files and folders in current directory.
-
-```bash
 pwd
-```
 
-Shows current working directory path.
+
+Displays current working directory.
 
 ---
 
-## Step 3: Create Directory
 
-```bash
-mkdir <directory_name>
-```
+## Step 3: List Files
 
-Creates a new folder.
 
-```bash
 ls
-```
 
-Verifies the directory is created.
+Shows files and folders.
 
 ---
 
-## Step 4: Navigate Between Directories
+## Step 4: Create Directory
 
-```bash
+
+mkdir test
+
+
+Creates a new directory named test.
+
+---
+
+## Step 5: Change Directory
+
+
+cd test
+
+
+Moves into test directory.
+
+---
+
+## Step 6: Create File
+
+
+touch file.txt
+
+
+Creates a new file.
+
+---
+
+## Step 7: Verify File
+
+ls
+
+
+Shows file.txt.
+
+---
+
+## Step 8: Copy File
+
+
+cp file.txt file2.txt
+
+
+Creates a copy of file.txt.
+
+---
+
+## Step 9: Verify Copy
+
+
+ls
+
+
+Shows file.txt and file2.txt.
+
+
+---
+
+## Step 10: View File Content
+
+
+cat file.txt
+
+
+Displays file content.
+
+---
+
+## Step 11: Go Back
+
 cd ..
-```
 
-Moves one level up in directory structure.
-
-```bash
-cd <path>
-```
-
-Moves to a specific directory.
-
-<img width="494" height="288" src="https://github.com/user-attachments/assets/a24856ec-4939-4c36-8997-dc0a493efa47" />
+Moves to previous directory.
 
 ---
 
-## Step 5: File Operations
+## Step 12: Delete Directory
 
-```bash
-cat <file_name>
-```
+rm -r test
 
-Displays file content (error if file doesn’t exist).
 
-```bash
-touch <file_name>
-```
-
-Creates a new empty file.
+Deletes test directory.
 
 ---
 
-## Step 6: Edit File using VI Editor
+## Step 13: Final Check
 
-```bash
-vi <file_name>
-```
+ls
 
-Opens file in VI editor for editing.
-
-<img width="500" height="280" src="https://github.com/user-attachments/assets/51e5ce53-80f0-4a87-bdf0-061dd067ee6c" />
-
-VI Basic Controls:
-
-* Press `i` → Insert mode
-* Press `Esc` → Exit insert mode
-* Type `:wq` → Save and exit
-
----
-
-## Step 7: Help Command (Manual Page)
-
-```bash
-man ls
-```
-
-Opens manual/help page for `ls` command.
-
-<img width="502" height="281" src="https://github.com/user-attachments/assets/51e5ce53-80f0-4a87-bdf0-061dd067ee6c" />
+Verifies deletion.
 
 ---
 
 ## Summary
 
-* Practiced basic Linux commands on OCI instance
-* Learned directory navigation, file creation, and editing
-* Used manual pages for command help
-
+- Logged in as root user  
+- Used mkdir to create directory  
+- Used cd to navigate  
+- Used touch to create file  
+- Used cp to copy file  
+- Used rm to delete directory  
