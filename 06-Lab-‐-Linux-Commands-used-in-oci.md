@@ -1,130 +1,216 @@
-# Linux Commands Practice
+# Linux Commands Practice (OCI Instance)
 
 ---
 
 ## Step 1: Login to Instance
+- Login as: `root`  
+- Enter password when prompted  
 
-login as: root
-
-<img width="491" height="283" alt="image" src="https://github.com/user-attachments/assets/bcdc5f84-9091-41ca-951b-2ee4f43f6060" />
- 
-
-Enter password when prompted.
-
-Logs into the system as root user.
+<img src="https://github.com/user-attachments/assets/19a236c3-3314-4288-829a-91cd3f8999e6" />
 
 ---
 
 ## Step 2: Check Current Directory
+```
 
 pwd
 
-Displays current working directory.
+```
 
 ---
 
 ## Step 3: Move to Root Directory
+```
 
 cd /
 
-Moves to the root directory of the system.
+```
 
 ---
 
 ## Step 4: List Files
+```
 
 ls
 
-Shows files and folders.
+```
 
 ---
 
 ## Step 5: Create Directory
+```
 
 mkdir test
 
-Creates a new directory named test.
+```
 
 ---
 
-## Step 6: Change Directory
+## Step 6: Enter Directory
+```
 
 cd test
 
-Moves into test directory.
+```
 
 ---
 
 ## Step 7: Create File
+```
 
 touch file.txt
 
-Creates a new file.
+```
 
 ---
 
-## Step 8: Verify File
+## Step 8: Write Content using echo
+```
 
-ls
+echo "Hello OCI Linux" > file.txt
 
-Shows file.txt.
+```
 
----
-
-## Step 9: Copy File
-
-cp file.txt file2.txt
-
-Creates a copy of file.txt.
+<img src="https://github.com/user-attachments/assets/e120398b-95fb-43a4-8b66-0fc3f6b12842" />
 
 ---
 
-## Step 10: Verify Copy
-
-ls
-
-Shows file.txt and file2.txt.
-
----
-
-## Step 11: View File Content
+## Step 9: View File Content
+```
 
 cat file.txt
 
-Displays file content.
+```
 
 ---
 
-## Step 12: Go Back
+## Step 10: Edit File using vi Editor
+```
 
-cd ..
+vi file.txt
 
-Moves to previous directory.
+```
+
+<img src="https://github.com/user-attachments/assets/e216b995-0188-4ef1-80f5-de2ada383e84" />
+
+### Inside vi Editor
+- Press `i` → enter INSERT mode  
+- Type: `This is edited content`  
+- Press `Esc`  
+- Type `:wq`  
+- Press Enter  
 
 ---
 
-## Step 13: Delete Directory
+## Step 11: Verify Updated Content
+```
 
-rm -r test
+cat file.txt
 
-Deletes test directory.
+```
+
+<img src="https://github.com/user-attachments/assets/9c009054-bbf9-44a1-a0a8-6b50f2dacf81" />
 
 ---
 
-## Step 14: Final Check
+## Step 12: Copy File
+```
+
+cp file.txt file2.txt
+
+```
+
+---
+
+## Step 13: Verify Files
+```
 
 ls
 
-Verifies deletion.
+```
+
+---
+
+## Step 14: Check System Information
+```
+
+date
+uname -a
+
+```
+
+---
+
+## Step 15: Check IP Address
+```
+
+ip a
+
+```
+
+---
+
+## Step 16: Disk and Memory Check
+```
+
+df -h
+free -h
+
+```
+
+---
+
+## Step 17: Process Check
+```
+
+ps aux
+
+```
+
+---
+
+## Step 18: SSH Service Commands
+```
+
+systemctl status sshd
+systemctl restart sshd
+systemctl start sshd
+systemctl stop sshd
+
+```
+
+<img src="https://github.com/user-attachments/assets/dcf057f4-4bff-4753-b228-8051c4480e26" />
+
+---
+
+## Step 19: Go Back and Delete Directory
+```
+
+cd ..
+rm -r test
+
+```
+
+<img src="https://github.com/user-attachments/assets/ec18ab5e-dfbd-4f15-b1ff-b92a516f4bf5" />
+
+---
+
+## Step 20: Final Verification
+```
+
+ls
+
+```
+
+<img src="https://github.com/user-attachments/assets/ea716900-b297-4387-af15-e63693431bbd" />
 
 ---
 
 ## Summary
+- Practiced file and directory management  
+- Used `touch`, `echo`, `cat`, and `vi` editor  
+- Edited and saved files using `:wq`  
+- Managed SSH service using `systemctl`  
+- Checked system, memory, and network details  
+```
 
-- Logged in as root user  
-- Used cd / to move to root directory  
-- Used mkdir to create directory  
-- Used cd to navigate  
-- Used touch to create file  
-- Used cp to copy file  
-- Used rm to delete directory  
