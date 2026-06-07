@@ -1,4 +1,4 @@
-# Hi 👋, I'm Shreya Srivastava
+# Hi, I'm Shreya Srivastava
 
 ### Electronics & Communication Engineering Student | Cloud Enthusiast | Aspiring Software Engineer
 
