@@ -91,13 +91,6 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-##  GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shreyaoci&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyaoci&layout=compact)
-
----
 
 ##  Connect With Me
 
