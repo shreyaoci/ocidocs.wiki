@@ -100,7 +100,7 @@ I am actively preparing for internships and placement opportunities while expand
 
  Email: srivastavashreyu453@gmail.com
 
- LeetCode: leetcode.com/u/shreya_srivastava912/
+ LeetCode: https://leetcode.com/u/shreya_srivastava912/
 ---
 
 ##  Fun Fact
