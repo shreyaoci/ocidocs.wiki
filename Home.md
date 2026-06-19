@@ -14,7 +14,7 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I am an Electronics and Communication Engineering student with a strong interest in software development and cloud computing. I enjoy solving coding problems, learning new technologies, and building practical projects that enhance my technical skills.
 
@@ -46,7 +46,7 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-## ☁️ Featured Project
+##  Featured Project
 
 ### Oracle Cloud Infrastructure (OCI) Setup & Deployment
 
@@ -58,7 +58,7 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-## 💼 Experience
+##  Experience
 
 ### IoT & Embedded Systems Trainee
 **Schortek India Pvt. Ltd., Lucknow**
@@ -70,7 +70,7 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Data Structures & Algorithms
 - LeetCode Problem Solving
@@ -81,7 +81,7 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-## 🎯 Goals for 2026
+##  Goals for 2026
 
 - Solve 300+ DSA problems
 - Strengthen Python and Software Development skills
@@ -91,7 +91,7 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shreyaoci&show_icons=true)
 
@@ -99,23 +99,24 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-## 🌐 Connect With Me
+##  Connect With Me
 
-💼 LinkedIn: https://www.linkedin.com/in/shreya-srivastava-10155b382
+ LinkedIn: https://www.linkedin.com/in/shreya-srivastava-10155b382
 
-💻 GitHub: https://github.com/shreyaoci
+ GitHub: https://github.com/shreyaoci
 
-📧 Email: srivastavashreyu453@gmail.com
+ Email: srivastavashreyu453@gmail.com
 
+ LeetCode: leetcode.com/u/shreya_srivastava912/
 ---
 
-## 💡 Fun Fact
+##  Fun Fact
 
 I enjoy exploring emerging technologies, solving coding challenges, and continuously learning new skills to grow as an engineer.
 
 ---
 
-### ⭐ Motto
+###  Motto
 
 > "Success is built through consistency, curiosity, and continuous learning."
 
