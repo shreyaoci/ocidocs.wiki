@@ -22,7 +22,7 @@ I am actively preparing for internships and placement opportunities while expand
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Programming Languages
 - C
