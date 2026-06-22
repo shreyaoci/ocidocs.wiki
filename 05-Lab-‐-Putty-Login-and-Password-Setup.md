@@ -69,7 +69,7 @@ passwd root
 ## Step 8: Backup SSH Configuration
 
 ```bash
-cp -p /etc/ssh/sshd_config /etc/ssh/sshd_config_bkp
+cp -pr /etc/ssh/sshd_config /etc/ssh/sshd_config_bkp
 ```
 
 <img width="472" height="285" alt="image" src="https://github.com/user-attachments/assets/7da1b723-a280-4fa8-877d-7b725c4602f7" />
