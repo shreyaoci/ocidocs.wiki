@@ -1,90 +1,131 @@
-# Oracle Cloud Infrastructure (OCI) - Boot Volume & Block Volume Management
+# Oracle Cloud Infrastructure (OCI) - Block Volume Management
 
-## Project Overview
+## 📌 Project Overview
 
-This project demonstrates how to manage storage resources in Oracle Cloud Infrastructure (OCI). It includes verifying the compute instance, checking the boot volume, and creating a new block volume with a backup policy.
+This project demonstrates the creation and management of **Block Volumes** in Oracle Cloud Infrastructure (OCI). It covers navigating to the Block Storage service, creating a block volume, configuring performance and backup policies, and verifying successful creation.
 
 ---
 
-## Step 1: Verify Compute Instance
+## 🛠️ Services Used
+
+- Oracle Cloud Infrastructure (OCI)
+- Block Storage
+- Block Volume
+- Backup Policies
+
+---
+
+## Step 1: Open Storage Service
 
 Navigate to:
 
-Compute → Instances
+```
+Storage
+```
 
-Verify that the instance is in the **Running** state.
+Then select **Block Volumes**.
 
 **Why?**
-A running compute instance confirms that the virtual machine is active and ready to use.
 
-![image](https://github.com/user-attachments/assets/STEP1-LINK)
+The Storage service in OCI provides persistent storage resources. Block Volumes are used to add extra storage to compute instances.
+
+![Storage Service](PASTE_IMAGE_LINK_HERE)
 
 ---
 
-## Step 2: View Instance Details
+## Step 2: View Block Volumes
 
-Open the compute instance and verify the instance configuration.
+The **Block Volumes** page displays all block volumes available in the selected compartment.
+
+Click **Create Block Volume**.
 
 **Why?**
-This confirms the operating system, shape, and availability domain.
 
-![image](https://github.com/user-attachments/assets/STEP2-LINK)
+This page helps manage existing block volumes and allows users to create new storage volumes.
+
+![Block Volumes List](PASTE_IMAGE_LINK_HERE)
 
 ---
 
-## Step 3: Verify Boot Volume
+## Step 3: Configure Block Volume
 
-Navigate to:
+Fill in the required details.
 
-Compute → Instances → Storage
+| Field | Value | Purpose |
+|-------|-------|---------|
+| Name | test_bv | Identifies the block volume |
+| Compartment | compute_compartment | Organizes OCI resources |
+| Availability Domain | AD-3 | Must match the compute instance's Availability Domain so the volume can be attached |
+| Tags | Optional | Used for resource organization |
 
-Verify the attached Boot Volume.
+Click **Create Block Volume**.
 
 **Why?**
-The boot volume contains the operating system required to boot the instance.
 
-![image](https://github.com/user-attachments/assets/STEP3-LINK)
+A block volume must be created in the same Availability Domain as the compute instance to ensure successful attachment.
+
+![Create Block Volume](PASTE_IMAGE_LINK_HERE)
 
 ---
 
-## Step 4: Open Block Volume Service
+## Step 4: Configure Volume Size and Performance
 
-Navigate to:
+Keep the default settings:
 
-Storage → Block Volumes → Create Block Volume
+- **Volume Size:** 50 GB
+- **Performance:** Balanced
 
 **Why?**
-Block Volumes provide additional persistent storage.
 
-![image](https://github.com/user-attachments/assets/STEP4-LINK)
+- **50 GB** provides additional storage capacity.
+- **Balanced Performance** offers a good balance between cost and performance for general workloads.
+
+![Volume Size and Performance](PASTE_IMAGE_LINK_HERE)
 
 ---
 
-## Step 5: Configure Block Volume
+## Step 5: Configure Backup Policy
 
-Fill the required details:
-
-- Name: test_bv
-- Availability Domain: AD-3
-- Size: 50 GB
-- Performance: Balanced
-- Backup Policy: Gold
+Select the **Gold Backup Policy**.
 
 **Why?**
 
-- **AD-3:** The block volume must be in the same Availability Domain as the compute instance so it can be attached.
-- **Balanced:** Provides a good balance between performance and cost.
-- **Gold Backup Policy:** Automatically creates daily, weekly, and monthly backups.
+The Gold policy automatically creates:
 
-![image](https://github.com/user-attachments/assets/STEP5-LINK)
+- Daily incremental backups
+- Weekly backups
+- Monthly backups
+
+This helps protect data and improves disaster recovery.
+
+![Backup Policy](PASTE_IMAGE_LINK_HERE)
 
 ---
 
-## Step 6: Block Volume Created Successfully
+## Step 6: Verify Block Volume Creation
 
-Verify that the block volume status is **Available**.
+After the volume is created, verify the following:
+
+- Status: **Available**
+- Availability Domain: **AD-3**
+- Auto-tuned Performance: Enabled/Default
 
 **Why?**
-This indicates that the volume is ready to be attached to a compute instance.
 
-![image](https://github.com/user-attachments/assets/STEP6-LINK)
+The **Available** status confirms that the block volume has been created successfully and is ready to be attached to a compute instance.
+
+![Block Volume Created](PASTE_IMAGE_LINK_HERE)
+
+---
+
+# Learning Outcomes
+
+- Understood OCI Block Storage.
+- Created a new Block Volume.
+- Learned why the Availability Domain must match the compute instance.
+- Configured storage performance.
+- Applied the Gold Backup Policy.
+- Verified successful block volume creation.
+
+---
+
