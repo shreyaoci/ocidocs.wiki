@@ -102,6 +102,21 @@ Designed and deployed a secure cloud infrastructure using Oracle Cloud Infrastru
 
 ---
 
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech)**  
+**Specialization:** Electronics & Communication Engineering (ECE)  
+**College:** Shri Ramswaroop Memorial College of Engineering and Management  
+**University:** Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow  
+**Current Status:** Final Year  
+**Expected Graduation:** 2027  
+**Current CGPA:** 8.04 / 10.00  
+
+## 🎂 Date of Birth
+
+**09 January 2005**
+
+
 # 💼 Experience
 
 ## IoT & Embedded Systems Trainee
